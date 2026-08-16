@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #00698f;
+}
+
+#grafico {
+    border: 1px solid #ccc;
+}
